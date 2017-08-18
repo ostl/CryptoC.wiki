@@ -144,61 +144,17 @@ For the latter use case, the banks actually would benefit from using a free and 
 
 It is still noteworthy that we have chosen to work with the bitcoin network for multiple reasons. It is already there, and it would be hard to bootstrap a similar network without weighing in the exit cost. The size of the bitcoin network and the security provided by its hashing rate is also critic and provides a certain level of security towards identified attacks (Sybille and Double spend, DoS). 
 
+Bitcoin also has a strong community of cryptographers, developers and investors who are building mresilient systems and innovative functional applications. We can mention the Blockstream satellite project and Bitcoin Fibre for the infrastructure, Lightning network and Sidechains and Derivechains. 
 
+This said, bitcoin itself suffers from several systemic flaws which could contribute to its failure on the long run for the same reasons the actual monetary system is failing. 
 
+We will discuss the major problems we face with bitcoin now:
 
+- Governance: the Bitcoin ecosystem is is vast but stakeholders must be able to reach consensus through known  and expected mechanisms. 
+- Energy consuming: Not replicate PoW. Critics are numerous but it is working in a way which bootstrapped a network from few nodes to a large portion of the world's computation power. 
+- Centralization: It is centralized in Chinese miners, but it is still better tha being attacked by these Chinese (they bring more power). 
+- Ownership’s unequal distribution: For instance we have a lot of issues regarding this point. Satoshi is reported to hold ~900k BTC, the FBI would have 174k BTC etc...
+- Ecosystem: It is toxic environment with several actors playing politics to gain authority on the network. We encourage different implementations, but we don't root for DoSing or spamming.
+- Actual usage: Poor
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-Financial inclusion = Fluid wealth distribution
-
-
-- Financial inclusion is one of the mechanisms of wealth distribution (Wars, Regulation, Political economics)
-- Financial inclusion != More bank accounts
-- Financial inclusion tends to achieve wealth distribution: Internet of money
-
-
-
-
-Bitcoin:
-Financial technology for financial institutions
-Financial protocol for bank CTOs
-What is bitcoin for us and for banks Beyond the urban legend
-- Financial technology (precious metal coins, paper money, bonds…) 
-- A new way of transacting: Like emails for mailing
-- Financial network or protocol
-How to use it
-- Micro international transfers (remittance for underdeveloped countries) No volatility exposure: p2p between 2 entities (disintermediation)
-- Sidechains and drivechains (2 way pegging, merge mining, etc..)
-- Financial product (exposed to volatility)
-Risks and challenges:
-- Energy consuming
-- Centralization
-- Ownership’s unequal distribution
-- Actual usage and ecosystem
-Mitigation and technical implementation:
-Bitcoin for bitdinar: Reserves in Bitcoin, possibility of additional security, 
-
-
-In each segment we will have 3 parts:
-
-Proposition
-Risks
-Mitigation and technical implementation 
+We have tried to mitigate these threats in conceiving Bitdinar.
