@@ -72,9 +72,9 @@ I do not think that economics are the only reason why people would want to kill 
 
 Internet and communication technology bring to the humankind new - potentially pacific - options. There are also other ways which are more persistent and softer like social mobility through education and/or expatriation. This is how humans always interacted overtime.
 
-**Legacy systems:**
+**Legacy systems chimera:**
 
-It seems today normal that anyone can set up an email server and start sending /receiving emails from different addresses. But few decades ago, only a postal office could do such things to dispatch mail, and no one would have tried to substitute them. It involved large logistic investments, labor and a know-how that only state level institutions can afford. As an example, postal offices wanted to charge 0.5 cents per email sent so they don’t lose their monolpoly. A similar paradigm shift also occurred in the music industry.
+It seems today normal that anyone can set up an email server and start sending /receiving emails from different addresses. But few decades ago, only a postal office could do such things to dispatch mail, and no one would have tried to substitute them. It involved large logistic investments, labor and a know-how that only state level institutions can afford. As an example, postal offices wanted to charge 0.5 cents per email sent so they don’t lose their monopoly. A similar paradigm shift also occurred in the music industry.
 
 The same way anybody can have an email address today, financial inclusion means that anyone can and should also have an internet money account, or wallet, on which he could receive and send funds as easily as emails.
 
