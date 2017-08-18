@@ -114,7 +114,7 @@ We already start to see banks willing to have 1 billion customer, or large compa
 
 Because of the inefficiencies that the actual banking system has, the adoption of digital money can occur soon, and then the outcomes of such innovations can only be negative for the normal citizen, or the internet user.
 
-**Internet banking:** 
+**Internet banking fairy tale:** 
 
 New financial systems must have low barriers to entry for internet users and professionals. They also need to maintain high availability and maintain their integrity via aggressive security. 
 
@@ -130,7 +130,7 @@ Financial inclusion must enable economic actors to strive for their own well-bei
 
 The theory of economic equilibrium must not be assumed but rather pursued, using information technology. For equal quality and equal the spent, the wages for a given work must be balanced through transparent and  frictionless networks. 
 
-**The importance of bitcoin:**
+**The importance of the bitcoin unciron:**
 
 What is bitcoin? Flipping bits. I will not reply to this question because it’s a large topic, and I do not really care about bitcoin.
 
